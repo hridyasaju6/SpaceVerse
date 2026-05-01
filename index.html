@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>SpaceVerse</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Archivo+Black&family=Bebas+Neue&family=Bitcount+Grid+Double:wght@100..900&family=Bungee&family=Caveat:wght@400..700&family=Chela+One&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Gravitas+One&family=Great+Vibes&family=Italianno&family=Lora:ital,wght@0,400..700;1,400..700&family=Luxurious+Roman&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Patua+One&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playpen+Sans:wght@100..800&family=Playwrite+NZ+Basic:wght@100..400&family=Redressed&family=Rubik+Maps&family=Rubik+Vinyl&family=Sail&family=Satisfy&family=Sonsie+One&family=Trade+Winds&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg space-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand brand-logo" href="#"><em>SpaceVerse</em></a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-anim" href="#exploration">Exploration</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-anim" href="#planets">Planets</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-anim" href="#dwarf">Dwarf Planets</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-anim" href="#smissions">Missions</a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-anim" href="#moon">Moon</a>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-anim" href="#gallery">Gallery</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn book-btn" href="#booking">Book Now</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="exploration">
+
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="./images/video.mp4" type="video/mp4">
+        </video>
+
+        <div class="hero-content text-center">
+
+            <h1 id="head">EXPLORE THE <br>UNIVERSE</h1>
+            <h3>Discover planets, missions and the future of space travel</h3>
+
+            <a href="#planets" class="btn btn-info mt-3">Explore Planets</a>
+            <a href="#booking" class="btn btn-outline-light mt-3">Book Space Visit</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- PLANET EXPLORER -->
+
+    <section class="planet-section" id="planets">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5">Planet Explorer</h2>
+
+            <!-- MERCURY -->
+
+            <div class="row align-items-center planet-row mercury" data-aos="fade-right">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/Mercury.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Mercury</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 4,879 km</li>
+                        <li><strong>Gravity:</strong> 3.7 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Very thin (oxygen, sodium)</li>
+                        <li><strong>Moons:</strong> 0</li>
+                        <li><strong>Fun Fact:</strong> Mercury has the most extreme temperature changes in the solar
+                            system.</li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+            <!-- VENUS -->
+
+            <div class="row align-items-center planet-row flex-md-row-reverse venus" data-aos="fade-left">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/venus.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Venus</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 12,104 km</li>
+                        <li><strong>Gravity:</strong> 8.87 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Carbon dioxide with sulfuric acid clouds</li>
+                        <li><strong>Moons:</strong> 0</li>
+                        <li><strong>Fun Fact:</strong> Venus rotates in the opposite direction of most planets.</li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+            <!-- EARTH -->
+
+            <div class="row align-items-center planet-row earth" data-aos="fade-right">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/Earth.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Earth</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 12,742 km</li>
+                        <li><strong>Gravity:</strong> 9.8 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Nitrogen and oxygen</li>
+                        <li><strong>Moons:</strong> 1 (Moon)</li>
+                        <li><strong>Fun Fact:</strong> Earth is the only known planet that supports life.</li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+            <!-- MARS -->
+
+            <div class="row align-items-center planet-row flex-md-row-reverse mars" data-aos="fade-left">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/mars.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Mars</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 6,779 km</li>
+                        <li><strong>Gravity:</strong> 3.71 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Carbon dioxide</li>
+                        <li><strong>Moons:</strong> 2 (Phobos & Deimos)</li>
+                        <li><strong>Fun Fact:</strong> Mars has the largest volcano in the solar system, Olympus Mons.
+                        </li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+            <!-- JUPITER -->
+
+            <div class="row align-items-center planet-row jupiter" data-aos="fade-right">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/jupiter.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Jupiter</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 139,820 km</li>
+                        <li><strong>Gravity:</strong> 24.79 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Hydrogen and helium</li>
+                        <li><strong>Moons:</strong> 95+</li>
+                        <li><strong>Fun Fact:</strong> Jupiter is the largest planet in the solar system.</li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+            <!-- SATURN -->
+
+            <div class="row align-items-center planet-row flex-md-row-reverse saturn" data-aos="fade-left">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/saturnn.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Saturn</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 116,460 km</li>
+                        <li><strong>Gravity:</strong> 10.44 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Hydrogen and helium</li>
+                        <li><strong>Moons:</strong> 146+</li>
+                        <li><strong>Fun Fact:</strong> Saturn is famous for its beautiful rings.</li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+            <!-- URANUS -->
+
+            <div class="row align-items-center planet-row uranus" data-aos="fade-right">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/uranuss.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Uranus</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 50,724 km</li>
+                        <li><strong>Gravity:</strong> 8.69 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Hydrogen, helium, methane</li>
+                        <li><strong>Moons:</strong> 27</li>
+                        <li><strong>Fun Fact:</strong> Uranus rotates on its side.</li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+            <!-- NEPTUNE -->
+
+            <div class="row align-items-center planet-row flex-md-row-reverse neptune " data-aos="fade-left">
+
+                <div class="col-md-4 text-center">
+                    <img src="./images/neptune.png" class="planet-img">
+                </div>
+
+                <div class="col-md-8">
+                    <br><br>
+                    <h3>Neptune</h3>
+
+                    <ul class="planet-info">
+                        <li><strong>Diameter:</strong> 49,244 km</li>
+                        <li><strong>Gravity:</strong> 11.15 m/s²</li>
+                        <li><strong>Atmosphere:</strong> Hydrogen, helium, methane</li>
+                        <li><strong>Moons:</strong> 14</li>
+                        <li><strong>Fun Fact:</strong> Neptune has the fastest winds in the solar system.</li>
+                    </ul>
+                    <br><br>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+    <section class="space-fact-strip">
+
+        <div class="container">
+
+            <div class="fact-wrapper">
+
+                <!-- ICON SPACE -->
+
+                <div class="fact-icon" data-aos="fade-right">
+                    <img src="images/buulb.png" alt="Fact Icon">
+                </div>
+
+                <!-- FACT TEXT -->
+
+                <div class="fact-text" data-aos="fade-right">
+                    <p>
+                        <strong>Did You Know?<br></strong> A year on <strong>Neptune</strong> lasts
+                        <strong>165 Earth years</strong> because it is the farthest planet from the Sun
+                        in our Solar System.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MISSION TRACKER -->
+
+    <section class="section dark" id="missions">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5"> Space Mission Tracker</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="card p-3">
+                        <h4>Artemis II</h4>
+                        <p>NASA mission to orbit the Moon</p>
+                        <span class="badge bg-warning">Upcoming</span>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="card p-3">
+                        <h4>Chandrayaan-3</h4>
+                        <p>India lunar landing mission</p>
+                        <span class="badge bg-success">Completed</span>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="zoom-in">
+                    <div class="card p-3">
+                        <h4>Mars Sample Return</h4>
+                        <p>Future Mars sample mission</p>
+                        <span class="badge bg-secondary">Planned</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DWARF PLANETS -->
+
+    <section id="dwarf" class="dwarf-section py-5">
+
+        <div class="container">
+
+            <h2 class="section-title text-center mb-5"> Dwarf Planets</h2>
+
+            <div class="row g-4">
+
+                <!-- PLUTO -->
+
+                <div class="col-md-4">
+
+                    <div class="dwarf-card" data-aos="flip-right">
+
+                        <div class="dwarf-img">
+
+                            <img src="./images/pluto.jpg">
+
+
+                        </div>
+
+                        <div class="dwarf-content">
+
+                            <h4>Pluto</h4>
+
+                            <p>
+                                Pluto is a dwarf planet located in the Kuiper Belt.
+                                It was once considered the ninth planet of the solar system.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CERES -->
+
+                <div class="col-md-4">
+
+                    <div class="dwarf-card" data-aos="flip-right">
+
+                        <div class="dwarf-img">
+
+                            <img src="./images/ceres.jpg">
+
+                        </div>
+
+                        <div class="dwarf-content">
+
+                            <h4>Ceres</h4>
+
+                            <p>
+                                Ceres is the only dwarf planet located in the asteroid belt between Mars and Jupiter.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ERIS -->
+
+                <div class="col-md-4">
+
+                    <div class="dwarf-card" data-aos="flip-right">
+
+                        <div class="dwarf-img">
+
+                            <img src="./images/Eris.jpg">
+
+                        </div>
+
+                        <div class="dwarf-content">
+
+                            <h4>Eris</h4>
+
+                            <p>
+                                Eris is one of the largest dwarf planets and is slightly smaller than Pluto but more
+                                massive.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- SOLAR SYSTEM OVERVIEW -->
+
+    <section class="solar-section">
+
+        <!-- Background Video -->
+        <video autoplay muted loop playsinline class="solar-video">
+            <source src="images/solar.mp4" type="video/mp4">
+        </video>
+
+        <div class="solar-overlay">
+
+            <div class="container">
+
+                <div class="row align-items-center">
+
+                    <!-- EMPTY SPACE LEFT -->
+
+                    <div class="col-lg-6"></div>
+
+                    <!-- CONTENT RIGHT -->
+
+                    <div class="col-lg-6">
+
+                        <div class="solar-card">
+
+                            <h2><b>Solar System</b> </h2>
+
+                            <p>
+                                The Solar System is a vast cosmic neighborhood centered around
+                                the Sun. It consists of eight planets, dwarf planets, moons,
+                                asteroids, and comets, all bound together by the Sun’s gravity.
+                            </p>
+
+                            <p>
+                                Our Solar System formed about <strong>4.6 billion years ago</strong>.
+                                The planets orbit the Sun in elliptical paths while countless
+                                smaller objects travel through space between them.
+                            </p>
+
+                            <p>
+                                From the rocky inner planets like Earth and Mars to the giant
+                                gas planets like Jupiter and Saturn, each world has unique
+                                features that help scientists understand the universe.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <br> <br>
+    <section class="space-fact-strip"id="fact">
+
+        <div class="container">
+
+            <div class="fact-wrapper">
+
+                <!-- ICON SPACE -->
+
+                <div class="fact-icon" data-aos="fade-right">
+                    <img src="images/buulb.png" alt="Fact Icon">
+                </div>
+
+                <!-- FACT TEXT -->
+
+                <div class="fact-text" data-aos="fade-right">
+                    <p>
+                        <strong>Did You Know?<br></strong> <strong>Mars</strong> has the largest volcano in the Solar
+                        System,
+                        called <strong>Olympus Mons</strong>. It is about <strong>22 km high</strong>, nearly
+                        <strong>three times taller than Mount Everest!</strong>
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SUCCESSFUL MISSIONS -->
+
+    <section class="mission-showcase py-5" id="smissions">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5"> Successful Space Missions</h2>
+
+            <!-- Mission 1 -->
+
+            <div class="row align-items-center mission-row mb-5">
+
+                <div class="col-md-6" data-aos="zoom-in">
+                    <img src="images/falc.jpg" class="mission-img">
+                </div>
+
+                <div class="col-md-6" data-aos="zoom-in">
+                    <h3><b>Falcon 9 Reusable Launch</b></h3> <br>
+                    <p>
+                        Falcon 9, developed by SpaceX, revolutionized modern spaceflight by becoming the first
+                        orbital-class reusable rocket. Designed to significantly reduce the cost of launching payloads
+                        into space, Falcon 9 can carry satellites, cargo, and even astronauts to low Earth orbit.</p>
+
+                    <p>After completing its mission, the rocket’s first-stage booster performs a controlled descent and
+                        lands vertically on a landing pad or drone ship in the ocean. This breakthrough technology
+                        allows the booster to be refurbished and reused for multiple launches, dramatically lowering
+                        space mission costs.</p>
+
+                    <p>Falcon 9 has successfully launched numerous missions, including Starlink satellite deployments,
+                        International Space Station (ISS) cargo missions, and crewed astronaut flights under NASA’s
+                        Commercial Crew Program. Its reliability and reusability have made it one of the most frequently
+                        launched rockets in the world, marking a new era of sustainable and cost-efficient space
+                        exploration.
+                    </p>
+
+                    <span class="badge bg-success">Successful Mission</span>
+
+                </div>
+
+            </div>
+
+            <!-- Mission 2 -->
+
+            <div class="row align-items-center mission-row flex-md-row-reverse mb-5">
+
+                <div class="col-md-6" data-aos="zoom-in">
+                    <img src="images/chandr.jpg" class="mission-img">
+                </div>
+
+                <div class="col-md-6" data-aos="zoom-in">
+                    <h3><b>Chandrayaan-3 Moon Landing</b></h3><br>
+                    <p>
+                        India became the first country to successfully land near the
+                        Moon's south pole. The mission demonstrated advanced landing
+                        technology and expanded lunar scientific research.
+                    </p>
+                    <p>
+                        Chandrayaan-3, launched by the Indian Space Research Organisation (ISRO), marked a historic
+                        milestone in space exploration. The mission successfully achieved a soft landing on the Moon’s
+                        south polar region on August 23, 2023, making India the first country to land in this
+                        challenging and unexplored area of the lunar surface.</p>
+
+                    <p>
+                        The mission consisted of a Vikram lander and the Pragyan rover, designed to study the Moon’s
+                        surface, analyze its composition, and conduct scientific experiments. The rover explored the
+                        lunar terrain, sending valuable data back to Earth about minerals, temperature variations, and
+                        the presence of elements such as sulfur.
+
+                    </p>
+
+
+                    <span class="badge bg-info">Historic Achievement</span>
+
+                </div>
+
+            </div>
+
+            <!-- Mission 3 -->
+
+            <div class="row align-items-center mission-row mb-5">
+
+                <div class="col-md-6" data-aos="zoom-in">
+                    <img src="images/art.jpg" class="mission-img">
+                </div>
+
+                <div class="col-md-6" data-aos="zoom-in">
+                    <h3><b>Artemis Moon Program</b></h3><br>
+                    <p>
+                        The Artemis Moon Program, led by NASA, is an ambitious international space exploration
+                        initiative aimed at returning humans to the Moon and establishing a sustainable presence there.
+                        Named after Artemis, the twin sister of Apollo in Greek mythology, the program continues the
+                        legacy of the historic Apollo missions that first landed humans on the Moon.
+                    </p>
+                    <p>The Artemis Moon Program, led by NASA, is an ambitious international space exploration initiative
+                        aimed at returning humans to the Moon and establishing a sustainable presence there. Named after
+                        Artemis, the twin sister of Apollo in Greek mythology, the program continues the legacy of the
+                        historic Apollo missions that first landed humans on the Moon.</p>
+                    <p>The program involves the powerful Space Launch System (SLS) rocket and the advanced Orion
+                        spacecraft, designed to carry astronauts farther into space than ever before. Artemis missions
+                        will also support the development of the Lunar Gateway, a space station that will orbit the Moon
+                        and serve as a hub for scientific research and astronaut missions.</p>
+
+                    <span class="badge bg-warning">Deep Space Mission</span>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="galaxy-section">
+
+        <video autoplay muted loop class="galaxy-video">
+            <source src="./images/galaxy.mp4" type="video/mp4">
+        </video>
+
+        <div class="galaxy-overlay">
+
+            <h2>Galaxies & Stars</h2>
+
+            <p>
+                A galaxy is a vast cosmic system made up of billions of stars, planets, gas, dust, and mysterious dark
+                matter, all bound together by gravity. Our home galaxy, the Milky Way, contains hundreds of billions of
+                stars spread across enormous spiral arms that stretch thousands of light-years through space. Each star
+                in a galaxy can potentially host its own planetary system, just like our own Solar System.
+            </p>
+            <p>Stars are massive glowing spheres of hot gas that produce light and heat through nuclear reactions in
+                their cores. They are the fundamental building blocks of galaxies and exist in vast numbers across the
+                universe. Our closest star, the Sun, provides the energy that supports life on Earth. Stars vary greatly
+                in size, brightness, and temperature, and over millions or billions of years they evolve into different
+                stages such as red giants, white dwarfs, or even supernova explosions.</p>
+
+        </div>
+
+    </section>
+
+    <!-- NEIL ARMSTRONG SECTION -->
+
+    <section class="sunita-section py-5">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5 astronaut-title">
+                Astronaut Spotlight: <em>Neil Armstrong</em>
+            </h2>
+
+            <div class="row align-items-center">
+
+                <!-- IMAGE AREA -->
+
+                <div class="col-md-5 text-center" data-aos="zoom-in-right">
+
+                    <img src="images/NEILL.png" class="img-fluid sunita-img" alt="Neil Armstrong">
+
+                </div>
+
+
+                <!-- CONTENT AREA -->
+
+                <div class="col-md-7 astronaut-card" data-aos="zoom-in-left">
+
+                    <p>
+                        Neil Armstrong was the first human to step on the Moon during the
+                        <strong>Apollo 11 mission in 1969</strong>. His historic achievement marked
+                        a turning point in human space exploration and demonstrated that
+                        humanity could reach beyond Earth.As the commander of Apollo 11, Armstrong piloted the Lunar
+                        Module
+                        <strong>Eagle</strong> and safely landed on the Moon's surface. His mission
+                        remains one of the most important milestones in the history of science
+                        and space exploration.
+                    </p>
+
+                    <blockquote class="sunita-quote">
+                        "That's one small step for man, one giant leap for mankind."
+                    </blockquote>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="launch-section">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- ROCKET IMAGE -->
+
+                <div class="col-lg-5 text-center" data-aos="fade-up" data-aos-duration="3000">
+
+                    <img src="images/rok.png" class="rocket-img" alt="Rocket Launch">
+
+                </div>
+
+
+                <!-- LAUNCH CONTENT -->
+
+                <div class="col-lg-7 text-center">
+
+                    <h2 class="launch-title">⏳ Next Launch</h2>
+
+                    <h3 class="mission-name">Artemis II Mission</h3>
+
+                    <p class="launch-date">December 2026</p>
+
+                    <div class="countdown launch">
+
+                        <div class="time-box" data-aos="flip-right">
+                            <span id="days">120</span>
+                            <p>Days</p>
+                        </div>
+
+                        <div class="time-box" data-aos="flip-right">
+                            <span id="hours">10</span>
+                            <p>Hours</p>
+                        </div>
+
+                        <div class="time-box" data-aos="flip-right">
+                            <span id="minutes">45</span>
+                            <p>Minutes</p>
+                        </div>
+
+                        <div class="time-box" data-aos="flip-right">
+                            <span id="seconds">20</span>
+                            <p>Seconds</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="space-fact-strip">
+
+        <div class="container">
+
+            <div class="fact-wrapper">
+
+                <!-- ICON SPACE -->
+
+                <div class="fact-icon" data-aos="fade-right">
+                    <img src="images/buulb.png" alt="Fact Icon">
+                </div>
+
+                <!-- FACT TEXT -->
+
+                <div class="fact-text" data-aos="fade-right">
+                    <p>
+                        <strong>Did You Know?<br></strong> A day on <strong>Venus</strong> is longer than a year!
+                        Venus takes about <strong>243 Earth days</strong> to rotate once, but only
+                        <strong>225 Earth days</strong> to orbit the Sun.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- MOON PHASES -->
+
+    <section class="moon-section py-5" id="moon">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5"> Phases of the Moon</h2>
+
+            <div class="row text-center g-4">
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/newmoon.png" class="moon-img">
+                        <h5>New Moon</h5>
+                        <p>The Moon is not visible from <br>Earth.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/WAX.png" class="moon-img">
+                        <h5>Waxing Crescent</h5>
+                        <p>A small crescent begins to <br>appear.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/first.png" class="moon-img">
+                        <h5>First Quarter</h5>
+                        <p>Half of the Moon is <br>illuminated.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/waxx.png" class="moon-img">
+                        <h5>Waxing Gibbous</h5>
+                        <p>More than half of the Moon is <br> visible.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/neww.png" class="moon-img">
+                        <h5>Full Moon</h5>
+                        <p>The Moon is fully <br> illuminated.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/gib.png" class="moon-img">
+                        <h5>Waning Gibbous</h5>
+                        <p>The illuminated part begins <br> decreasing.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/quar.png" class="moon-img">
+                        <h5>Last Quarter</h5>
+                        <p>Half of the Moon is visible <br> again.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="moon-card" data-aos="flip-right">
+                        <img src="images/lasst.png" class="moon-img">
+                        <h5>Waning Crescent</h5>
+                        <p>A thin crescent before the New <br> Moon.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- sunita -->
+    <!-- SUNITA WILLIAMS SECTION -->
+
+    <section class="sunita-section py-5">
+
+        <div class="container">
+
+            <h2 class="text-center mb-5 astronaut-title">Astronaut Spotlight: Sunita Williams</h2>
+
+            <div class="row align-items-center">
+
+
+                <!-- CONTENT AREA -->
+
+                <div class="col-md-7 astronaut-card" data-aos="fade-right" data-aos-offset="300"
+                    data-aos-easing="ease-in-sine" id="astronauts">
+
+                    <p>
+                        Sunita Williams is an American astronaut and United States Navy officer
+                        who has made remarkable contributions to human space exploration.
+                        She has spent over <strong>300 days in space</strong> across multiple missions,
+                        making her one of the most experienced astronauts in history.
+                    </p>
+
+                    <p>
+                        She once held the record for the <strong>longest spaceflight by a woman</strong>
+                        and completed several spacewalks, demonstrating extraordinary
+                        courage and dedication to space exploration.
+                    </p>
+
+                    <blockquote class="sunita-quote">
+                        "The path from dreams to success does exist.
+                        May you have the vision to find it, the courage to get onto it,
+                        and the perseverance to follow it."
+                    </blockquote>
+
+                </div>
+
+                <!-- IMAGE AREA -->
+
+                <div class="col-md-5 text-center" data-aos="zoom-in-left">
+
+                    <img src="./images/Sunita.png" class="img-fluid sunita-img" alt="Sunita Williams">
+
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- SPACE FACT STRIP -->
+
+    <section class="space-fact-strip">
+
+        <div class="container">
+
+            <div class="fact-wrapper">
+
+                <!-- ICON SPACE -->
+
+                <div class="fact-icon" data-aos="fade-right">
+                    <img src="images/buulb.png" alt="Fact Icon">
+                </div>
+
+                <!-- FACT TEXT -->
+
+                <div class="fact-text" data-aos="fade-right" >
+                    <p>
+                        <strong>Did You Know?<br></strong> Jupiter is so enormous that more than 1,300 Earth-sized
+                        planets could fit inside it, making it the largest planet in our solar system
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="alien-section" id="alien">
+
+        <div class="container">
+
+            <h2 class="text-center alien-title"> Cosmic Mystery</h2>
+
+            <div class="row align-items-center text-center">
+
+                <!-- LEFT ALIEN IMAGE -->
+
+                <div class="col-md-3" data-aos="zoom-in-right">
+                    <img src="images/ali2.png" class="alien-img" alt="Alien">
+                </div>
+
+                <!-- CONTENT -->
+
+                <div class="col-md-6 alien-content" data-aos="flip-up">
+
+                    <h3>Are We Alone in the Universe?</h3>
+
+                    <p>
+                        The universe contains billions of galaxies and trillions of planets.
+                        Scientists believe that somewhere among these distant worlds, life
+                        might exist beyond Earth.
+                    </p>
+
+                    <p>
+                        Astronomers use powerful telescopes and radio signals to search for
+                        signs of extraterrestrial civilizations through programs like SETI.
+                    </p>
+
+                    <blockquote>
+                        "The universe is a pretty big place. If it's just us, seems like an awful waste of space."
+                    </blockquote>
+
+                </div>
+
+                <!-- RIGHT ALIEN IMAGE -->
+
+                <div class="col-md-3" data-aos="zoom-in-left">
+                    <img src="images/aliii.png" class="alien-img" alt="Alien">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section class="astronaut-faq py-5">
+
+        <div class="container">
+
+            <h2 class="text-center text-info mb-4">Astronaut FAQs</h2>
+
+            <div class="accordion" id="faqAccordion">
+
+                <!-- Question 1 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq1">
+
+                            How do astronauts sleep in space?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            Astronauts sleep in special sleeping bags attached to the walls inside the International
+                            Space Station. Because of microgravity, they float instead of lying on a bed. The sleeping
+                            bags keep them from drifting around the cabin while they sleep. Astronauts usually sleep for
+                            about 8 hours a day, just like people on Earth.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Question 2 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+
+                            How do astronauts eat in space?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            Food is specially packaged so it doesn't float away. Astronauts often eat dehydrated meals
+                            that are mixed with water before eating.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Question 3 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+
+                            How do astronauts train for space missions?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            Astronauts train for years through simulations, underwater spacewalk practice, spacecraft
+                            operation training, and survival exercises to prepare for the challenges of living and
+                            working in space
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Question 4 -->
+
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq4">
+
+                            Who was the first person to walk on the Moon?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+                            The first person to walk on the Moon was Neil Armstrong. He stepped onto the lunar surface
+                            on July 20, 1969, during the historic Apollo 11 Moon Landing. As he took his first step, he
+                            famously said, “That's one small step for man, one giant leap for mankind.” This mission
+                            marked a major milestone in human space exploration.
+                        </div>
+
+                    </div>
+
+                </div>
+                <!-- question 4 -->
+                <div class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq5">
+                            How do astronauts communicate with Earth?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+
+                        <div class="accordion-body">
+
+                            Astronauts communicate with mission control on Earth using radio signals and satellite
+                            communication systems, allowing them to send messages, receive instructions, and share data
+                            during space missions.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- BOOKING FORM -->
+    <section id="booking" class="container py-5">
+
+        <h2 class="section-title text-center">Visit a Space Station</h2>
+
+        <div class="row justify-content-center">
+
+            <div class="col-lg-6">
+
+                <form class="space-form">
+
+                    <input type="text" class="form-control mb-3" placeholder="Full Name" required>
+
+                    <input type="email" class="form-control mb-3" placeholder="Email Address" required>
+
+                    <input type="number" class="form-control mb-3" placeholder="Age" required>
+
+                    <select class="form-select mb-3">
+
+                        <option selected>Select Space Station</option>
+
+                        <option>International Space Station (NASA)</option>
+
+                        <option>Tiangong Space Station (China)</option>
+
+                        <option>Mir Space Station (Russia)</option>
+
+                        <option>Skylab (NASA)</option>
+
+                        <option>Gaganyaan Orbital Station (ISRO - India)</option>
+
+                    </select>
+
+                    <button class="btn w-100 book-btn">
+                        Book Space Station Visit
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- GALLERY -->
+    <section id="gallery" class="gallery-section container-fluid py-5">
+
+        <!-- <h2 class="section-title text-center">Space Gallery</h2> -->
+
+        <div class="gallery-wrapper">
+
+            <div class="gallery-track">
+
+
+                <img src="./images/g2.jpg">
+                <img src="./images/g8.jpg">
+                <img src="./images/g4.jpg">
+                <img src="./images/g12.jpg">
+                <img src="./images/g16.jpg">
+                <img src="./images/g7.jpg">
+                <img src="./images/g55.jpg">
+                <img src="./images/g6.jpg">
+                <img src="./images/g11.jpg">
+                <img src="./images/space1.jpg">
+                <img src="./images/g66.jpg">
+                <img src="./images/g88.png">
+                <img src="./images/g01.png">
+
+
+                <!-- repeat images for smooth loop -->
+                <img src="./images/g2.jpg">
+                <img src="./images/g8.jpg">
+                <img src="./images/g4.jpg">
+                <img src="./images/g12.jpg">
+                <img src="./images/g16.jpg">
+                <img src="./images/g7.jpg">
+                <img src="./images/g55.jpg">
+                <img src="./images/g6.jpg">
+                <img src="./images/g11.jpg">
+                <img src="./images/space1.jpg">
+                <img src="./images/g66.jpg">
+                <img src="./images/g01.png">
+                < </div>
+
+            </div>
+
+    </section>
+
+    <!-- footer -->
+    <footer class="space-footer">
+
+        <div class="container">
+
+            <div class="row gy-4">
+
+                <!-- BRAND -->
+
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="footer-logo">Space Explorer Hub</h3>
+
+                    <p>
+                        Discover the universe, explore planets, missions, and fascinating
+                        space facts. Your gateway to the cosmos and beyond.
+                    </p>
+
+                    <div class="social-icons">
+
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- NAVIGATION -->
+
+                <div class="col-lg-2 col-md-6">
+                    <h5>Explore</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="#exploration">Exploration</a></li>
+                        <li><a href="#planets">Planets</a></li>
+                        <li><a href="#dwarf">Dwarf Planets</a></li>
+                        <li><a href="#smissions">Missions</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- MORE LINKS -->
+
+                <div class="col-lg-2 col-md-6">
+                    <h5>Resources</h5>
+
+                    <ul class="footer-links">
+                        <li><a href="#missions">Space Missions</a></li>
+                        <li><a href="#astronauts">Astronauts</a></li>
+                        <li><a href="#fact">Space Facts</a></li>
+                        <li><a href="#alien">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+
+                </div>
+
+
+                <!-- CONTACT -->
+
+                <div class="col-lg-4 col-md-6" id="contact">
+
+                    <h5>Contact</h5>
+
+                    <p><i class="fa fa-envelope"></i> info@spaceexplorerhub.com</p>
+
+                    <p><i class="fa fa-location-dot"></i> Global Space Research Center</p>
+
+                    <p><i class="fa fa-phone"></i> +91 98765 43210</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- COPYRIGHT -->
+            <br><br>
+            <div class="footer-bottom rights">
+
+                <p>© 2026 SpaceVerse | All rights reserved</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+<!-- AOS script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
